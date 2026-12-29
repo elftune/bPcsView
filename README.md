@@ -1,3 +1,8 @@
+# Notice
+
+- This is a personal project. I am not accepting issues or pull requests at this time.
+- これは個人開発プロジェクトのため、Issueやプルリクエストは受け付けていません。
+
 # bPcsView
 
 - BMSビューワーです(見る/聞くだけ)。過去作 `bP` のスピンオフです。
@@ -14,7 +19,7 @@ BMS: Lyrith -迷宮リリス-[INSANE] | ユメミド, Movie:テンソル / Illus
 
 ## 使い方
 
-- ダウンロードは [Releases](https://github.com/elftune/bPcsView/releases/) から行えます。ZIPファイルをダウンロードして任意のフォルダに展開してください
+- ダウンロードは [Releases](https://github.com/elftune/bPcsView/releases/) から行えます。ZIPファイルをダウンロードして任意のフォルダに展開してください。なおソースファイルの配布は行っておりません
 - `bPcsView.exe` を実行してください。ダウンロード数が少ないのでWindowsの保護機能により実行がブロックされると思いますが、詳細表示から実行を選んでください
 - BMSファイルのドラッグ&ドロップ、BMS一覧やプレイリストからファイルをダブルクリック、コマンドラインから `bPcsView BMSファイル名` 等で再生します
 - 実行ファイルと同じフォルダに `ffmpeg` フォルダを作り、ffmpeg公式サイトから入手したファイル一式を置くと、動画再生ルーチンを ffmpeg に任せることもできます（DxLib標準より若干軽いと思う）
